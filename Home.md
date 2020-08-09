@@ -56,6 +56,9 @@ Por ultimo, cuenta con un método llamado _save()_, que guarda el nuevo registro
 
 ### Pruebas
 Para hacer pruebas, el usuario y contraseña son "admin" y "admin123", respectivamente.
-
+**IMAGENES DE PRUEBA**
+![Inicio Sesión](https://raw.githubusercontent.com/esteban-treley/evidenciafinal/master/IMGS/inicio_sesion.jpeg)
+![Crear Doctor](https://raw.githubusercontent.com/esteban-treley/evidenciafinal/master/IMGS/crear_doctor.jpeg)
+![Crear Paciente](https://raw.githubusercontent.com/esteban-treley/evidenciafinal/master/IMGS/crear_paciente.jpeg)![Administrar Cita](https://raw.githubusercontent.com/esteban-treley/evidenciafinal/master/IMGS/adm_citas.jpeg)![Lista de Citas](https://raw.githubusercontent.com/esteban-treley/evidenciafinal/master/IMGS/lista.jpeg)
 ## Diagrama de flujo
 ![Diagrama de flujo](https://raw.githubusercontent.com/esteban-treley/evidenciafinal/master/WhatsApp%20Image%202020-08-08%20at%206.57.35%20PM.jpeg)
