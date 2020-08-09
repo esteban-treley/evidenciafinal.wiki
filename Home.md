@@ -27,7 +27,7 @@ _getPatients():_ esta funcion crea una lista de objetos de tipo paciente con los
 _getDates():_ esta funcion crea una lista de objetos de tipo date con los registros que están en el archivo Date.csv.
 _showDates():_ esta funcion muestra todas las citas con sus doctores.
 
-**Doctor**
+**Doctor:**
 Esta clase contiene la información del doctor (id, nombre y especialidad), y con el metodo save() se guarde en su respectivo archivo.
 Esta clase tiene tres atributos: _id_, _name_ y _speciality_.
 
@@ -35,7 +35,7 @@ Tiene sus diversos constructores, y sus setters y getters (de los atributos ante
 También cuenta con un método llamado _setConsecutiveId()_, que toma el ultimo ID registrado, agregandole su consecutivo, siendo el nuevo ID.
 Por ultimo, cuenta con un método llamado _save()_, que guarda el nuevo registro en el archivo CSV. 
 
-**Patient**
+**Patient:**
 Esta clase contiene la información del paciente (id, nombre), y con el metodo save() se guarde en su respectivo archivo.
 Esta clase tiene tres atributos: _id_ y _name_.
 
@@ -43,7 +43,7 @@ Tiene sus diversos constructores, y sus setters y getters (de los atributos ante
 También cuenta con un método llamado _setConsecutiveId()_, que toma el ultimo ID registrado, agregandole su consecutivo, siendo el nuevo ID.
 Por ultimo, cuenta con un método llamado _save()_, que guarda el nuevo registro en el archivo CSV.
 
-**Date**
+**Date:**
 Esta clase contiene la información del doctor (id, fecha, hora, motivo, id de doctor, id de paciente), y con el metodo save() se guarde en su respectivo archivo.
 Esta clase tiene tres atributos: _id_, _date_, _time_, _doctorId_, _patientId_.
 
