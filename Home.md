@@ -27,3 +27,4 @@ Posteriormente, abrir consola y ejecutar java -cp [ruta de archivo .jar] com.myc
 Para hacer pruebas, el usuario y contraseña son "admin" y "admin123", respectivamente.
 
 ## Diagrama de flujo
+![Diagrama de flujo](https://raw.githubusercontent.com/esteban-treley/evidenciafinal/master/WhatsApp%20Image%202020-08-08%20at%206.57.35%20PM.jpeg)
